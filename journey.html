@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Our Journey</title>
+
+    <!-- 📱 MOBILE SUPPORT -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            text-align: center;
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            overflow-x: hidden;
+        }
+
+        /* NAVBAR */
+        nav {
+            background: rgba(255, 77, 136, 0.9);
+            padding: 12px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        /* CONTAINER */
+        .container {
+            margin-top: 30px;
+            padding: 15px;
+        }
+
+        h2 {
+            color: white;
+            font-size: 24px;
+        }
+
+        /* AUDIO */
+        .audio-box {
+            margin: 15px 0;
+        }
+
+        audio {
+            width: 90%;
+            max-width: 300px;
+        }
+
+        /* LETTER BOX */
+        .letter-box {
+            width: 95%;
+            max-width: 650px;
+            margin: 30px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: left;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        .letter-box p {
+            margin-bottom: 15px;
+        }
+
+        /* HEARTS */
+        .hearts::before,
+        .hearts::after {
+            content: "💖 💕 💗 💓 💞";
+            position: absolute;
+            width: 100%;
+            animation: float 10s linear infinite;
+            font-size: 18px;
+        }
+
+        .hearts::after {
+            animation-delay: 5s;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(100vh); }
+            100% { transform: translateY(-10vh); }
+        }
+
+        /* 📱 MOBILE FIX */
+        @media (max-width: 600px) {
+
+            h2 {
+                font-size: 20px;
+            }
+
+            .letter-box {
+                font-size: 15px;
+                padding: 15px;
+            }
+
+            nav a {
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="memories.html">Memories</a>
+    <a href="letter.html">Letter</a>
+    <a href="gift.html">Gift</a>
+    <a href="journey.html">Journey</a>
+    <a href="surprise.html">Surprise</a>
+</nav>
+
+<div class="container">
+    <h2>Our Journey 💕</h2>
+
+    <!-- 🎵 AUDIO -->
+    <div class="audio-box">
+        <audio controls autoplay loop>
+            <source src="WhatsApp Ptt 2026-04-19 at 9.29.50 AM.ogg" type="audio/ogg">
+        </audio>
+    </div>
+
+    <!-- 💌 LETTER -->
+    <div class="letter-box">
+
+        <p>💌 <b>OUR JOURNEY</b></p>
+
+        <p>It’s almost been five years since our friendship started 🥹💖. Honestly, I never thought you would become this close to me… I never imagined you would become like my family ❤️.</p>
+
+        <p>The day I first saw you, I just thought, “Who is this girl? She looks so silent and calm…” 😊</p>
+
+        <p>I don’t even remember how our friendship started, but somehow, it turned into something so special 💕.</p>
+
+        <p>Now, you are not just my friend… you are my family 🫶❤️. You mean so much more to me than words can ever express 🥹.</p>
+
+        <p>There were so many times when I got angry at you 😔… but you never shouted at me or got angry back. You stayed calm, patient, and understanding every single time 💖.</p>
+
+        <p>And whenever I feel low… no matter what time it is, if I call you, you always answer and talk to me 🥹📞. That means everything to me ❤️.</p>
+
+        <p>I truly wish that all your dreams come true 🌈✨. I really want to see you succeed in life.</p>
+
+        <p>And I know… one day, maybe in the next two years, you will proudly say, “I got my job” 💼💖. I have complete faith in you, Maggie ❤️.</p>
+
+        <p>From sharing small moments to all our memories together… everything with you means a lot to me 🥹💕.</p>
+
+        <p><b>No matter what happens, you will always be my BESTEST FRIEND ❤️.</b></p>
+
+    </div>
+</div>
+
+<div class="hearts"></div>
+
+</body>
+</html>
